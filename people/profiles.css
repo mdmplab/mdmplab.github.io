@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #07111f; color: #f7f9fc; font: 16px/1.65 Inter, "Noto Sans KR", system-ui, sans-serif; }
+main { width: min(760px, calc(100% - 36px)); margin: clamp(32px, 9vw, 100px) auto; }
+.back { display: inline-block; margin-bottom: 24px; color: #9ec2ff; }
+article { display: flex; align-items: flex-start; gap: 26px; padding: clamp(18px, 5vw, 40px); border: 1px solid #26384f; border-radius: 20px; background: #0d1b2d; overflow-wrap: anywhere; }
+h1 { font-size: clamp(26px, 6vw, 44px); margin: 0; line-height: 1.25; }
+p { margin: 12px 0 0; }
+.role, .english { color: #9ec2ff; }
+.role { margin: 0 0 8px; }
+.portrait { width: clamp(72px, 21vw, 145px); max-width: 33%; height: auto; border-radius: 12px; flex: none; }
+@media (max-width: 440px) { article { gap: 14px; } }
